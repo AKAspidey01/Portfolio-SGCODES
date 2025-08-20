@@ -1,0 +1,9 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="250" cy="250" r="250" fill="#171717"/>
+<mask id="mask0_2992_518" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="100" y="100" width="300" height="300">
+<path d="M400 100H100V400H400V100Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_2992_518)">
+<path d="M206.999 283.624L132.987 341.301L100.703 325.223V174.904L132.86 158.698L206.36 216.504L322.736 100L399.299 130.498V368.992L323.119 400L206.999 283.624ZM320.439 303.913V196.087L250.767 250.064L320.439 303.913ZM135.539 284.517L172.162 251.212L135.539 214.717V284.517Z" fill="#0179CB"/>
+</g>
+</svg>
